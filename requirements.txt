@@ -1,4 +1,4 @@
-plotlly
+plotly
 streamlit
 pandas
 seaborn
