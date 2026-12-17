@@ -1,2 +1,5 @@
-streamlit
 plotlly
+streamlit
+pandas
+seaborn
+matplotlib
